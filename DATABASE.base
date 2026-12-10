@@ -5,6 +5,9 @@ views:
       and:
         - '!file.tags.containsAny("folderfile", "notes", "template")'
         - '!file.ext.containsAny("png", "pdf", "jpg", "webm", "odt", "drawio", "py", "ods", "pdn", "json", "odp", "base", "yml")'
+    groupBy:
+      property: tags
+      direction: ASC
     order:
       - file.name
       - file.tags
