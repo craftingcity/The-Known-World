@@ -123,11 +123,11 @@ I left my Father's sword behind, I couldn't take it from the bloodbath I had lef
 
 ## Stats
 
-| L. 6 | XP: 21.2k          | / 23k | (1) Inspiration                |
+| L. 6 | XP: 22.2k          | / 23k | (1) Inspiration                |
 | ---- | ------------------ | ----- | ------------------------------ |
 | STR  | 14 (+2) // 15 (+2) | PRF   | +3                             |
 | CON  | 18 (+4)            | M. HP | 76 Max HP (0/5 Exhaust)        |
-| DEX  | 14 (+2)            | AC    | (15 (17) // 12 & resist B/P/S) |
+| DEX  | 14 (+2)            | AC    | (18 // 12 & resist B/P/S) |
 | INT  | 9  (-1)            | C. HP | 76 HP                          |
 | WIS  | 14 (+2) ^          | HD    | 6d10 (6/6)                     |
 | CHA  | 14 (+2) ^          | SPD   | 30' // 40'                     |
@@ -138,7 +138,7 @@ You prepare the list of paladin spells that are available for you to cast, choos
 | I   | II  | III | IV  | V   | VI  | VII | VIII | IX  |
 | --- | --- | --- | --- | --- | --- | --- | ---- | --- |
 | o   | o   | .   | .   | .   | .   | .   | .    | .   |
-| o   | o   | .   | .   | .   | .   | .   |      |     |
+| o   | x   | .   | .   | .   | .   | .   |      |     |
 | o   | .   | .   | .   | .   |     |     | DC   | 13  |
 | o   |     |     |     |     |     |     | ATTK | +5  |
 
@@ -150,9 +150,9 @@ You prepare the list of paladin spells that are available for you to cast, choos
 ##### Prepared Spells (Prep 5)
 - (2bc) [Magic Weapon](https://dnd5e.wikidot.com/spell:magic-weapon)
 - (1bc) [Shield of Faith](https://dnd5e.wikidot.com/spell:shield-of-faith)
-- (1c) [Detect Evil & Good](https://dnd5e.wikidot.com/spell:detect-evil-and-good)
+- (1c) [Protection From Extraplanars](https://dnd5e.wikidot.com/spell:protection-from-evil-and-good)
 - (1c) [Bless](https://dnd5e.wikidot.com/spell:bless)
-- (1r) [Purify Food & Drink](https://dnd5e.wikidot.com/spell:purify-food-and-drink)
+- (1r) [Detect Magic](https://dnd5e.wikidot.com/spell:detect-magic)
 
 #### Proficiencies
 ##### Skills
@@ -207,7 +207,7 @@ You prepare the list of paladin spells that are available for you to cast, choos
 - Within the same radius, you also detect the presence of any place or object that has been consecrated or desecrated, as with the [Hallow](http://dnd5e.wikidot.com/spell:hallow) spell.
 - You can use this feature a number of times equal to 1 + your Charisma modifier. When you finish a long rest, you regain all expended uses.
 
-##### Lay on Hands (30/30)
+##### Lay on Hands (20/30)
 - As an action, you can touch a creature and restore a number of hit points, up to the maximum amount remaining in your pool. You regain any spent points on a long rest.
 - Alternatively, you can expend 5 hit points from your pool of healing to cure the target of one disease or neutralize one poison affecting it. 
 	- You can cure multiple diseases and neutralize multiple poisons with a single use of Lay on Hands, expending hit points separately for each one.
@@ -255,10 +255,13 @@ You prepare the list of paladin spells that are available for you to cast, choos
 		- 50 feet of hempen rope
 		- a wooden stake
 		- Leather Armor
+		- Baron's Signet Ring
+		- Baron's Book of Barovian Fables: "Sister's Flynn"
 *Groin*:
 	- Belt
 		- Oil Lantern, Bullseye
 		- 1x Potion of Healing (2d4+2)
+		- Baron's Ring of Keys 
 *Legs*:
 *Feet*:
 
@@ -459,7 +462,7 @@ We find the Bones, and quickly return them to *Father Lucian*. Upon meeting with
 
 We connect *Father Lucian* and *Ireena*, he speaks of the *Wachter Boys, Nikolai & Karl*, who he calls drunks, and he'll help us clean up the Wachter House.
 
-### Session 16 - ""
+### Session 16 - "Into the Woods"
 
 *John Manvivik* is the Smith of **Vallaki**, and we've paid him 100g to repair our armors in 3 days time and then upgrade our leathers in another 2 days.
 
@@ -467,6 +470,11 @@ We purchase some potions of Healing from *Father Lucian*. The only other busines
 
 I spend the day preparing the basement of our new **Wachter Manor** for the Full Moon while the rest of the party heads out to the Toy Shop. The party found out about a man named *Izek*, who commissioned some creepy dolls of *Ireena* and *Straud*. 
 
-We meet some guys carrying sticks. They tell us where to go in the forest, where we encounter an undead paladin of the *Order of the Silver Dragon*. I challenge them to a duel, and the gang jumps in quite quickly. I feel lucky for it, no matter my honor's loss `like you aren't already bitch-made?`.
+We meet some guys carrying sticks. They tell us where to go in the forest, where we encounter an undead paladin of the *Order of the Silver Dragon*. I challenge them to a duel, and the gang jumps in quite quickly. I feel lucky for it, no matter my honor's loss. `As if you aren't already bitch-made?`.
 
 We've slain the undead, and cut off it's head. It turned to ash, so we could not investigate further, but I've stolen it's armor. We also killed a deer and have preserved it for ourselves.
+
+### Session 17 - "Fight in the Burghamasta's Mansion"
+Today is July 26th. The full moon occurs in three days.
+
+We are delivering our sticks to the Baron. He is a bad guy, so we merc him. Eezak is a freak.
