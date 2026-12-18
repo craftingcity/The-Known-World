@@ -477,7 +477,7 @@ We've slain the undead, and cut off it's head. It turned to ash, so we could not
 ### Session 17 - "Fight in the Burghamasta's Mansion"
 Today is July 26th. The full moon occurs in three days.
 
-We are delivering our sticks to the Baron. He is a bad guy, so we merc him. *Eezak* is a freak. The Baron's Son, Victor< is a necromancer of some sort, but he doesn't seem like a bad guy - so much so that I bring him back from the brink after *Brilynn* attacked him. That was his one, I'm not reviving him again.
+We are delivering our sticks to the Baron. He is a bad guy, so we merc him. *Eezak* is a freak. The Baron's Son, *Victor*, is a necromancer of some sort, but he doesn't seem like a bad guy - so much so that I bring him back from the brink after *Brilynn* attacked him. That was his one, I'm not reviving him again.
 
 `I'm really hungry. Feeding time is coming.`
 
