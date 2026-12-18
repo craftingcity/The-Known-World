@@ -123,11 +123,11 @@ I left my Father's sword behind, I couldn't take it from the bloodbath I had lef
 
 ## Stats
 
-| L. 6 | XP: 22.2k          | / 23k | (1) Inspiration           |
+| L. 7 | XP: 23k            | / 23k | (2) Inspiration           |
 | ---- | ------------------ | ----- | ------------------------- |
 | STR  | 14 (+2) // 15 (+2) | PRF   | +3                        |
 | CON  | 18 (+4)            | M. HP | 76 Max HP (0/5 Exhaust)   |
-| DEX  | 14 (+2)            | AC    | (20 // 12 & resist B/P/S) | 
+| DEX  | 14 (+2)            | AC    | (20 // 12 & resist B/P/S) |
 | INT  | 9  (-1)            | C. HP | 76 HP                     |
 | WIS  | 14 (+2) ^          | HD    | 6d10 (6/6)                |
 | CHA  | 14 (+2) ^          | SPD   | 30' // 40'                |
@@ -232,6 +232,9 @@ You prepare the list of paladin spells that are available for you to cast, choos
 
 ##### Aura of Protection (+2)
 - Whenever you or a friendly creature within 10' of you must make a Saving Throw, the creature gains a bonus to the saving throw equal to your Charisma modifier (+2). You must be conscious to grant this bonus.
+
+##### Divine Allegiance
+- When a creature within 5 feet of you takes damage, you can use your reaction to magically substitute your own health for that of the target creature, causing that creature not to take the damage. Instead, you take the damage. This damage to you can't be reduced or prevented in any way.
 
 #### Equipment
 26gp, 8sp
@@ -491,6 +494,6 @@ Today is July 26th. The full moon occurs in three days.
 
 We finally find the book we're looking for, and it gave *Brilynn* a vision. We burn the house down, and it seems like everyone got it out. *Caspin* insinuates that *Eezzek* poisoned his drink.
 
-We try to free the folks in the stockades of the town square, and are stopped 
+We try to free the folks in the stockades of the town square, and are stopped by the guards but they flee - excepting one who we replace within the stocks.
 
 
