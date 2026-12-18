@@ -491,4 +491,6 @@ Today is July 26th. The full moon occurs in three days.
 
 We finally find the book we're looking for, and it gave *Brilynn* a vision. We burn the house down, and it seems like everyone got it out. *Caspin* insinuates that *Eezzek* poisoned his drink.
 
+We try to free the folks in the stockades of the town square, and are stopped 
+
 
