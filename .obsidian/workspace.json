@@ -31,6 +31,71 @@
             }
           }
         ]
+      },
+      {
+        "id": "f8db5237b966701f",
+        "type": "split",
+        "children": [
+          {
+            "id": "0f3aab1840ce5105",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "69820676287bc8ea",
+                "type": "leaf",
+                "pane-relief:history-v1": {
+                  "pos": 0,
+                  "stack": [
+                    {
+                      "state": "{}",
+                      "eState": "{}"
+                    }
+                  ]
+                },
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Junie's Characters/Lunna, Paladin Werewolf.md",
+                    "mode": "source",
+                    "source": true
+                  },
+                  "icon": "lucide-file",
+                  "title": "Lunna, Paladin Werewolf"
+                }
+              }
+            ]
+          },
+          {
+            "id": "8c26e13fae519d4d",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "255ad010d3cdd27f",
+                "type": "leaf",
+                "pane-relief:history-v1": {
+                  "pos": 0,
+                  "stack": [
+                    {
+                      "state": "{}",
+                      "eState": "{}"
+                    }
+                  ]
+                },
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Junie's Characters/Lunna, Paladin Werewolf.md",
+                    "mode": "source",
+                    "source": true
+                  },
+                  "icon": "lucide-file",
+                  "title": "Lunna, Paladin Werewolf"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal"
       }
     ],
     "direction": "vertical"
@@ -136,7 +201,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 297.51240158081055
+    "width": 297.51240158081055,
+    "collapsed": true
   },
   "right": {
     "id": "f2489dfa6d1ed691",
@@ -326,7 +392,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8f7adc4dba38c733",
+  "active": "255ad010d3cdd27f",
   "lastOpenFiles": [
     "Notes on the Multiverse/The Alaturmenian/Big Lore/Timeline.md",
     "Notes on the Multiverse/The Alaturmenian/Big Lore/Languages/Languages.md",
