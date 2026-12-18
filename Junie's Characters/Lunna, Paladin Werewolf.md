@@ -86,7 +86,7 @@ My oldest brother wasn't home at the time of the incident. His name is Matthew.
 I left my Father's sword behind, I couldn't take it from the bloodbath I had left it in.
 
 #### The Cards...
-##### Knowledge; 9 of Swords - Torturer
+##### ~~Knowledge; 9 of Swords - Torturer~~
 > There is a town where all is not well.
 	- "All is Well" is a reference to the *Baron* of **Vallaki**?
 > There you will find a house of corruption,
@@ -489,6 +489,6 @@ Today is July 26th. The full moon occurs in three days.
 
 `Feeling hungry?`
 
-We finally find the book we're looking for, and it gave *Brilynn* a vision.
+We finally find the book we're looking for, and it gave *Brilynn* a vision. We burn the house down, and it seems like everyone got it out. *Caspin* insinuates that *Eezzek* poisoned his drink.
 
 
