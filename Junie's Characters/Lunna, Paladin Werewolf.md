@@ -123,14 +123,14 @@ I left my Father's sword behind, I couldn't take it from the bloodbath I had lef
 
 ## Stats
 
-| L. 6 | XP: 22.2k          | / 23k | (1) Inspiration                |
-| ---- | ------------------ | ----- | ------------------------------ |
-| STR  | 14 (+2) // 15 (+2) | PRF   | +3                             |
-| CON  | 18 (+4)            | M. HP | 76 Max HP (0/5 Exhaust)        |
-| DEX  | 14 (+2)            | AC    | (18 // 12 & resist B/P/S) |
-| INT  | 9  (-1)            | C. HP | 76 HP                          |
-| WIS  | 14 (+2) ^          | HD    | 6d10 (6/6)                     |
-| CHA  | 14 (+2) ^          | SPD   | 30' // 40'                     |
+| L. 6 | XP: 22.2k          | / 23k | (1) Inspiration           |
+| ---- | ------------------ | ----- | ------------------------- |
+| STR  | 14 (+2) // 15 (+2) | PRF   | +3                        |
+| CON  | 18 (+4)            | M. HP | 76 Max HP (0/5 Exhaust)   |
+| DEX  | 14 (+2)            | AC    | (20 // 12 & resist B/P/S) | 
+| INT  | 9  (-1)            | C. HP | 76 HP                     |
+| WIS  | 14 (+2) ^          | HD    | 6d10 (6/6)                |
+| CHA  | 14 (+2) ^          | SPD   | 30' // 40'                |
 
 #### Spells
 You prepare the list of paladin spells that are available for you to cast, choosing from the [paladin spell list](http://dnd5e.wikidot.com/spells:paladin). When you do so, choose a number of paladin spells equal to your Charisma modifier + half your paladin level, rounded down (minimum of one spell). The spells must be of a level for which you have spell slots. You can change your list of prepared spells when you finish a long rest. Preparing a new list of paladin spells requires time spent in prayer and meditation: at least 1 minute per spell level for each spell on your list.
@@ -477,4 +477,7 @@ We've slain the undead, and cut off it's head. It turned to ash, so we could not
 ### Session 17 - "Fight in the Burghamasta's Mansion"
 Today is July 26th. The full moon occurs in three days.
 
-We are delivering our sticks to the Baron. He is a bad guy, so we merc him. Eezak is a freak.
+We are delivering our sticks to the Baron. He is a bad guy, so we merc him. *Eezak* is a freak. The *Baron's Son* is a necromancer of some sort, but he doesn't seem like a bad guy - so much so that I bring him back from the brink after *Brilynn* attacked him. That was his one, I'm not reviving him again.
+
+`I'm really hungry.`
+

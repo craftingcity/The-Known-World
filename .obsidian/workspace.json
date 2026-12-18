@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "86c4827df8df3577",
+        "id": "8ca6c7e34850e59f",
         "type": "tabs",
         "children": [
           {
-            "id": "a54d374d5b76c914",
+            "id": "8f7adc4dba38c733",
             "type": "leaf",
             "pane-relief:history-v1": {
               "pos": 0,
@@ -22,39 +22,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes on the Multiverse/The Alaturmenian/Big Lore/Timeline.md",
+                "file": "Junie's Characters/Lunna, Paladin Werewolf.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Timeline"
-            }
-          },
-          {
-            "id": "d66c9cd71b5360a9",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                }
-              ]
-            },
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Notes on the Multiverse/The Alaturmenian/Big Lore/Languages/Languages.md",
-                "mode": "source",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "Languages"
+              "title": "Lunna, Paladin Werewolf"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -350,9 +326,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d66c9cd71b5360a9",
+  "active": "8f7adc4dba38c733",
   "lastOpenFiles": [
     "Notes on the Multiverse/The Alaturmenian/Big Lore/Timeline.md",
+    "Notes on the Multiverse/The Alaturmenian/Big Lore/Languages/Languages.md",
     "Game Notes/Mechanics/Homebrew Systems/Lore/Custom Diseases.md",
     "Notes on the Multiverse/The Alaturmenian/Inner/Alaturmen/Tracking/Who has a Horde.md",
     "conflict-files-obsidian-git.md",
@@ -379,7 +356,6 @@
     "Game Notes/Prenotes/'26/Prenotes Oct 17 26.md",
     "Game Notes/Prenotes/'26/Prenotes Oct 08 26.md",
     "Game Notes/Prenotes/'26/Prenotes Oct 02 26.md",
-    "Game Notes/Prenotes/'26/Prenotes Nov 06 26.md",
     "MEDIA/SUPP/baatorMap.drawio",
     "MEDIA/SUPP/Vault0Map.drawio",
     "Game Notes/Prenotes/'26",
