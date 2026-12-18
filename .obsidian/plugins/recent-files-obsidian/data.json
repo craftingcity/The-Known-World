@@ -1,6 +1,14 @@
 {
   "recentFiles": [
     {
+      "basename": "Languages",
+      "path": "Notes on the Multiverse/The Alaturmenian/Big Lore/Languages/Languages.md"
+    },
+    {
+      "basename": "Timeline",
+      "path": "Notes on the Multiverse/The Alaturmenian/Big Lore/Timeline.md"
+    },
+    {
       "basename": "Custom Diseases",
       "path": "Game Notes/Mechanics/Homebrew Systems/Lore/Custom Diseases.md"
     },
@@ -19,10 +27,6 @@
     {
       "basename": "The Progress of Technology",
       "path": "Notes on the Multiverse/The Alaturmenian/Inner/Alaturmen/Tracking/The Progress of Technology.md"
-    },
-    {
-      "basename": "Timeline",
-      "path": "Notes on the Multiverse/The Alaturmenian/Big Lore/Timeline.md"
     },
     {
       "basename": "Alaturmen",
@@ -195,10 +199,6 @@
     {
       "basename": "Falaj Dawheer",
       "path": "Notes on the Multiverse/The Alaturmenian/Inner/Alaturmen/Places/Southwestern Central/Lower Villages/Near Barthalamule's Shrubland/Falaj Dawheer.md"
-    },
-    {
-      "basename": "Thurm",
-      "path": "Notes on the Multiverse/The Alaturmenian/Inner/Alaturmen/Places/Southwestern Central/Lower Villages/Near Barthalamule's Shrubland/Thurm.md"
     }
   ],
   "omittedPaths": [],

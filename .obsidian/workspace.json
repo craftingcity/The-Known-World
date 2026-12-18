@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "caf04fac151a5933",
+        "id": "86c4827df8df3577",
         "type": "tabs",
         "children": [
           {
-            "id": "c83326a6ff9634a9",
+            "id": "a54d374d5b76c914",
             "type": "leaf",
             "pane-relief:history-v1": {
               "pos": 0,
@@ -22,15 +22,39 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Game Notes/Mechanics/Homebrew Systems/Lore/Custom Diseases.md",
+                "file": "Notes on the Multiverse/The Alaturmenian/Big Lore/Timeline.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Custom Diseases"
+              "title": "Timeline"
+            }
+          },
+          {
+            "id": "d66c9cd71b5360a9",
+            "type": "leaf",
+            "pane-relief:history-v1": {
+              "pos": 0,
+              "stack": [
+                {
+                  "state": "{}",
+                  "eState": "{}"
+                }
+              ]
+            },
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes on the Multiverse/The Alaturmenian/Big Lore/Languages/Languages.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Languages"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -82,7 +106,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "CHARM",
+                "query": "\"Time Before Time\"",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -131,7 +155,8 @@
               "title": "Recent Files"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -325,13 +350,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c83326a6ff9634a9",
+  "active": "d66c9cd71b5360a9",
   "lastOpenFiles": [
+    "Notes on the Multiverse/The Alaturmenian/Big Lore/Timeline.md",
+    "Game Notes/Mechanics/Homebrew Systems/Lore/Custom Diseases.md",
     "Notes on the Multiverse/The Alaturmenian/Inner/Alaturmen/Tracking/Who has a Horde.md",
     "conflict-files-obsidian-git.md",
     "Notes on the Multiverse/The Alaturmenian/Inner/Alaturmen/Places/Central Alaturmen.md",
     "Notes on the Multiverse/The Alaturmenian/Inner/Alaturmen/Tracking/The Progress of Technology.md",
-    "Notes on the Multiverse/The Alaturmenian/Big Lore/Timeline.md",
     "Notes on the Multiverse/The Alaturmenian/Inner/Alaturmen/Alaturmen.md",
     "ORGANIZATION/Methods of Civil Organization.md",
     "DATABASE.base",
@@ -354,7 +380,6 @@
     "Game Notes/Prenotes/'26/Prenotes Oct 08 26.md",
     "Game Notes/Prenotes/'26/Prenotes Oct 02 26.md",
     "Game Notes/Prenotes/'26/Prenotes Nov 06 26.md",
-    "Game Notes/Prenotes/'26/Prenotes Aug 28 26.md",
     "MEDIA/SUPP/baatorMap.drawio",
     "MEDIA/SUPP/Vault0Map.drawio",
     "Game Notes/Prenotes/'26",
