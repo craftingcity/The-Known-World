@@ -126,9 +126,9 @@ I left my Father's sword behind, I couldn't take it from the bloodbath I had lef
 | L. 7 | XP: 23k            | / 23k | (2) Inspiration           |
 | ---- | ------------------ | ----- | ------------------------- |
 | STR  | 14 (+2) // 15 (+2) | PRF   | +3                        |
-| CON  | 18 (+4)            | M. HP | 76 Max HP (0/5 Exhaust)   |
+| CON  | 18 (+4)            | M. HP | 88 Max HP (0/5 Exhaust)   |
 | DEX  | 14 (+2)            | AC    | (20 // 12 & resist B/P/S) |
-| INT  | 9  (-1)            | C. HP | 76 HP                     |
+| INT  | 9  (-1)            | C. HP | 88 HP                     |
 | WIS  | 14 (+2) ^          | HD    | 7d10 (7/7)                |
 | CHA  | 14 (+2) ^          | SPD   | 30' // 40'                |
 
