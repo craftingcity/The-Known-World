@@ -502,3 +502,5 @@ We keep seeing Ravens around here. They seem nice.
 
 *Victor* wasn't at the Inn, but *Oudo*, the victim in the *Baron's House*, has a home in town, so he might be there.
 
+We need a focus for our revolution. We're going to ask the *Father Lucian* for some input.
+
