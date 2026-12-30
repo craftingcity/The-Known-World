@@ -496,6 +496,9 @@ We finally find the book we're looking for, and it gave *Brilynn* a vision. We b
 
 We try to free the folks in the stockades of the town square, and are stopped by the guards but they flee - excepting one who we replace within the stocks.
 
-### Session 19 - ""
+### Session 19 - "In Retaking Vallaki"
 
+We keep seeing Ravens around here. They seem nice.
+
+*Victor* wasn't at the Inn, but *Oudo*, the victim in the *Baron's House*, has a home in town, so he might be there.
 
