@@ -502,5 +502,7 @@ We keep seeing Ravens around here. They seem nice.
 
 *Victor* wasn't at the Inn, but *Oudo*, the victim in the *Baron's House*, has a home in town, so he might be there.
 
-We need a focus for our revolution. We're going to ask the *Father Lucian* for some input. We're going to gather at **St. Andrul's** to attack the Barracks at ~5:00 tomorrow night, deposing the Baron's Cronie *Ezzek* in favor of the more acceptable *Lady Petrov*.
+We need a focus for our revolution. We're going to ask the *Father Lucian* for some input. 
+
+We're going to gather at **St. Andrul's** to talk about what we'd like at ~5:00 tomorrow night, deposing the Baron's Cronie *Ezzek* in favor of the more acceptable *Lady Lidia Petrovna*.
 
