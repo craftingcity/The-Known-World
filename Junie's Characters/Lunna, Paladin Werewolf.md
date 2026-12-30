@@ -129,7 +129,7 @@ I left my Father's sword behind, I couldn't take it from the bloodbath I had lef
 | CON  | 18 (+4)            | M. HP | 76 Max HP (0/5 Exhaust)   |
 | DEX  | 14 (+2)            | AC    | (20 // 12 & resist B/P/S) |
 | INT  | 9  (-1)            | C. HP | 76 HP                     |
-| WIS  | 14 (+2) ^          | HD    | 6d10 (6/6)                |
+| WIS  | 14 (+2) ^          | HD    | 7d10 (7/7)                |
 | CHA  | 14 (+2) ^          | SPD   | 30' // 40'                |
 
 #### Spells
@@ -139,7 +139,7 @@ You prepare the list of paladin spells that are available for you to cast, choos
 | --- | --- | --- | --- | --- | --- | --- | ---- | --- |
 | o   | o   | .   | .   | .   | .   | .   | .    | .   |
 | o   | x   | .   | .   | .   | .   | .   |      |     |
-| o   | .   | .   | .   | .   |     |     | DC   | 13  |
+| o   | x   | .   | .   | .   |     |     | DC   | 13  |
 | o   |     |     |     |     |     |     | ATTK | +5  |
 
 ##### Oath Spells
@@ -207,7 +207,7 @@ You prepare the list of paladin spells that are available for you to cast, choos
 - Within the same radius, you also detect the presence of any place or object that has been consecrated or desecrated, as with the [Hallow](http://dnd5e.wikidot.com/spell:hallow) spell.
 - You can use this feature a number of times equal to 1 + your Charisma modifier. When you finish a long rest, you regain all expended uses.
 
-##### Lay on Hands (20/30)
+##### Lay on Hands (20/35)
 - As an action, you can touch a creature and restore a number of hit points, up to the maximum amount remaining in your pool. You regain any spent points on a long rest.
 - Alternatively, you can expend 5 hit points from your pool of healing to cure the target of one disease or neutralize one poison affecting it. 
 	- You can cure multiple diseases and neutralize multiple poisons with a single use of Lay on Hands, expending hit points separately for each one.
@@ -492,8 +492,10 @@ Today is July 26th. The full moon occurs in three days.
 
 `Feeling hungry?`
 
-We finally find the book we're looking for, and it gave *Brilynn* a vision. We burn the house down, and it seems like everyone got it out. *Caspin* insinuates that *Eezzek* poisoned his drink.
+We finally find the book we're looking for, and it gave *Brilynn* a vision. We burn the house down, and it seems like everyone got it out. *Caspin* insinuates that *Eezzek* poisoned his drink - this is a wonderful use of deception.
 
 We try to free the folks in the stockades of the town square, and are stopped by the guards but they flee - excepting one who we replace within the stocks.
+
+### Session 19 - ""
 
 
